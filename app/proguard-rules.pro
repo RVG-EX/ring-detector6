@@ -1,0 +1,4 @@
+-keepattributes *Annotation*
+-keep class com.ringdetector.** { *; }
+-dontwarn okhttp3.**
+-dontwarn okio.**

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">铃声检测</string>
+    <string-array name="notify_modes">
+        <item>ntfy.sh（免费，推荐）</item>
+        <item>Telegram Bot</item>
+        <item>ntfy.sh + Telegram 同时使用</item>
+    </string-array>
+</resources>

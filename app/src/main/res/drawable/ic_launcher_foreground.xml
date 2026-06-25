@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 电话图标 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30 C40.7,30 30,40.7 30,54 C30,67.3 40.7,78 54,78 C67.3,78 78,67.3 78,54 C78,40.7 67.3,30 54,30 Z M54,73 C43.5,73 35,64.5 35,54 C35,43.5 43.5,35 54,35 C64.5,35 73,43.5 73,54 C73,64.5 64.5,73 54,73 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M58,48 L50,48 L50,58 L44,58 L44,50 L50,50 L50,44 L58,44 L58,50 L64,50 L64,58 L58,58 Z" />
+    <!-- 铃声波纹 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,44 C33,47 32,50.5 32,54 C32,57.5 33,61 35,64"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FFFFFF"
+        android:fillColor="@android:color/transparent" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M39,40 C36,44 34,49 34,54 C34,59 36,64 39,68"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFFF"
+        android:fillColor="@android:color/transparent" />
+</vector>
