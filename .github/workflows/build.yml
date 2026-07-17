@@ -22,24 +22,27 @@ jobs:
     - name: 安装 Android SDK
       uses: android-actions/setup-android@v3
       with:
-        packages: 'platforms;android-35'
+        cmdline-tools-version: 'latest'
+        packages: 'platforms;android-35 build-tools;35.0.0 platform-tools'
+
+    - name: 接受 SDK 许可证
+      run: yes | ${ANDROID_SDK_ROOT}/cmdline-tools/latest/bin/sdkmanager --licenses || true
 
     - name: 生成 local.properties
-      run: echo "sdk.dir=$ANDROID_HOME" > local.properties
-
-    - name: 赋予 Gradle Wrapper 执行权限
       run: |
-        if [ -f gradlew ]; then chmod +x gradlew; fi
+        echo "sdk.dir=${ANDROID_SDK_ROOT}" > local.properties
+        echo "SDK路径: ${ANDROID_SDK_ROOT}"
+
+    - name: 安装 Gradle（跳过可能损坏的 wrapper）
+      uses: gradle/actions/setup-gradle@v4
+      with:
+        gradle-version: '8.9'
 
     - name: 编译 Debug APK
-      run: |
-        if [ -f gradlew ]; then
-          ./gradlew assembleDebug
-        else
-          gradle assembleDebug
-        fi
+      run: gradle assembleDebug --no-daemon --stacktrace
 
     - name: 上传 APK
+      if: success()
       uses: actions/upload-artifact@v4
       with:
         name: RingDetector-APK
